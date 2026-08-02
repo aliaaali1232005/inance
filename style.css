@@ -1,0 +1,635 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    border: none;
+    outline: none;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+
+}
+
+body {
+    height: 100svh;
+    max-width: 100svw;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+header {
+    background-color: lightblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin: 0px;
+}
+
+h1 {
+    color: blue;
+}
+
+nav ul {
+    display: flex;
+    gap: 10px;
+}
+
+.home {
+    color: blue;
+}
+
+.about {
+
+    color: black;
+
+}
+
+.service {
+
+    color: black;
+
+}
+
+.content-us {
+
+    color: black;
+
+}
+
+
+
+
+
+/* section1 */
+.section1 {
+    padding-top: 1%;
+    background-color: lightblue;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.info {
+    font-weight: bold;
+    margin: 200px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 10px;
+}
+
+.info h2 {
+    font-size: 30px;
+    color: blue;
+}
+
+.section1 img {
+    height: 50%;
+    padding: 10px;
+}
+
+.b1 {
+    color: white;
+    background-color: orange;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px;
+    margin: 4px;
+    height: 40px;
+    width: 140px;
+}
+
+.b1:hover {
+    background-color: transparent;
+    color: orange;
+    border: 1px solid orange;
+}
+
+/* section2 */
+
+
+.section2 {
+    padding-top: 1%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+
+
+
+}
+
+.services {
+
+    display: flex;
+    padding-top: 1%;
+    gap: 20px;
+    text-align: center;
+    /* position: absolute; */
+
+}
+
+.services1 {
+    display: flex;
+    padding-top: 1%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    box-shadow: 5px 5px 5px gray;
+    width: 350px;
+    height: 220px;
+
+}
+
+.services1:hover {
+    background-color: orange;
+
+}
+
+.services2 {
+    display: flex;
+    padding-top: 1%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    box-shadow: 5px 5px 5px gray;
+    background-color: orange;
+    width: 350px;
+    height: 220px;
+
+}
+
+.services3 {
+    display: flex;
+    padding-top: 1%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    box-shadow: 5px 5px 5px gray;
+    width: 350px;
+    height: 220px;
+
+
+}
+
+.services3:hover {
+    background-color: orange;
+
+}
+
+
+
+
+/* section3 */
+
+.section3 {
+    padding-top: 3%;
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.about-us {
+    font-weight: bold;
+    margin: 200px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 10px;
+}
+
+.about-us h2 {
+    font-size: 30px;
+    color: black;
+
+}
+
+.section3 img {
+    height: 50%;
+    padding: 10px;
+}
+
+.b2 {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px;
+    margin: 4px;
+    height: 40px;
+    width: 140px;
+    text-align: center;
+    background-color: rgb(24, 90, 203);
+
+}
+
+
+
+
+/* section4 */
+.section4 {
+    padding-top: 1%;
+    background-color: lightblue;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.provid {
+    font-weight: bold;
+    margin: 200px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 10px;
+}
+
+.provid h2 {
+    font-size: 30px;
+    color: blue;
+}
+
+.section4 img {
+    height: 50%;
+    padding: 10px;
+}
+
+.b3 {
+    color: white;
+    background-color: orange;
+    font-size: 20px;
+    padding: 10px;
+    margin: 4px;
+    height: 40px;
+    width: 140px;
+}
+
+/* section5 */
+
+.section5 {
+    padding-top: 1%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.section5 h2 {
+    font-size: 30px;
+    color: black;
+    text-align: center;
+
+}
+
+.our-service {
+    display: flex;
+    padding-top: 1%;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    margin: 70px;
+}
+
+.b4 {
+    color: white;
+    font-size: 15px;
+    height: 40px;
+    width: 140px;
+    text-align: center;
+    background-color: rgb(24, 90, 203);
+
+
+}
+
+.maintenance {
+    display: flex;
+    padding-top: 1%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    text-align: center;
+    box-shadow: 10px 10px 30px gray;
+    width: 300px;
+    height: 200px;
+}
+
+.maintenance i {
+    font-size: 30px;
+}
+
+.maintenance p {
+    font-size: 15px;
+    padding: 10px;
+    margin: 20px;
+    text-align: center;
+
+}
+
+
+.Plumbing {
+    display: flex;
+    padding-top: 1%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    text-align: center;
+    background-color: white;
+    box-shadow: 10px 10px 30px gray;
+    width: 300px;
+    height: 200px;
+
+}
+
+.Plumbing i {
+    font-size: 30px;
+}
+
+.Plumbing p {
+    font-size: 15px;
+    padding: 10px;
+    margin: 20px;
+    text-align: center;
+
+}
+
+.electrical {
+    display: flex;
+    padding-top: 1%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    text-align: center;
+    box-shadow: 10px 10px 30px gray;
+    width: 300px;
+    height: 200px;
+}
+
+.electrical i {
+    font-size: 30px;
+}
+
+.electrical p {
+    font-size: 15px;
+    padding: 10px;
+    margin: 20px;
+    text-align: center;
+
+}
+
+
+
+
+/* .section6 */
+
+.section6 {
+    padding-top: 1%;
+    background-color: white;
+    margin: 90px;
+    justify-content: center;
+    gap: 10px;
+}
+
+.section6 h2 {
+    font-size: 30px;
+    color: black;
+    margin: 20px;
+    padding: 0px;
+
+}
+
+.contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    margin-top: -130px;
+    gap: 20px;
+    width: 50%;
+    padding: 10px;
+}
+
+form input {
+    width: 100%;
+    /* border: 1px solid gray; */
+    padding: 10px;
+    gap: 10px;
+    box-shadow: 0px 0px 3px gray;
+
+
+}
+
+.message {
+    height: 90px;
+}
+
+.send {
+    background-color: rgb(24, 90, 203);
+    color: white;
+    padding: 10px 10px;
+    font-size: 16px;
+    width: 100px;
+
+}
+
+iframe {
+    margin: 10px;
+    width: 50%;
+    padding: 1px;
+}
+
+
+
+
+
+.footer {
+    padding: 1%;
+    background-color: rgb(24, 90, 203);
+    margin: 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    color: white;
+
+}
+
+
+
+
+
+
+
+@media (max-width:768px) {
+
+    /* Header */
+    header{
+        flex-direction: column;
+        justify-content: center;
+        gap: 15px;
+        text-align: center;
+    }
+
+    nav{
+        display: none;
+    }
+
+    /* Section 1 */
+    .section1{
+        flex-direction: column;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .info{
+        width: 100%;
+        margin: 0;
+        align-items: center;
+    }
+
+    .info h2{
+        font-size: 28px;
+    }
+
+    .section1 img{
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+    }
+
+    /* Section 2 */
+    .section2{
+        padding: 30px 15px;
+    }
+
+    .services{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 20px;
+    }
+
+    .services1,
+    .services2,
+    .services3{
+        width: 100%;
+        max-width: 350px;
+        height: 220px;
+        margin: 0 auto;
+    }
+
+    /* Section 3 */
+    .section3{
+        flex-direction: column;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .about-us{
+        width: 100%;
+        margin: 0;
+        align-items: center;
+    }
+
+    .section3 img{
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+    }
+
+    /* Section 4 */
+    .section4{
+        flex-direction: column;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .provid{
+        width: 100%;
+        margin: 0;
+        align-items: center;
+    }
+
+    .section4 img{
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+    }
+
+    /* Section 5 */
+    .our-service{
+        flex-direction: column;
+        margin: 20px 0;
+        gap: 20px;
+    }
+
+    .maintenance,
+    .electrical,
+    .Plumbing{
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* Section 6 */
+    .section6{
+        margin: 30px 15px;
+    }
+
+    .section6 h2{
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .contact{
+        flex-direction: column;
+    }
+
+    form{
+        width: 100%;
+        margin-top: 0;
+    }
+
+    iframe{
+        width: 100%;
+        height: 300px;
+    }
+
+    /* Footer */
+    .footer{
+        text-align: center;
+        padding: 20px;
+    }
+}
